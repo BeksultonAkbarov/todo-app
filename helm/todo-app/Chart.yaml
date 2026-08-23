@@ -1,0 +1,5 @@
+apiVersion: v2
+name: todo-app
+description: Flask + Postgres To-Do app
+version: 0.1.0
+appVersion: "1.0"

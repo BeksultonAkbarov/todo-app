@@ -1,0 +1,16 @@
+image:
+  repository: beksulton/todo-app
+  tag: latest
+
+replicaCount: 2
+
+service:
+  type: NodePort
+  port: 5000
+
+db:
+  image: postgres:16
+  user: todo_user
+  password: todo_pass
+  name: todos
+  storage: 1Gi
