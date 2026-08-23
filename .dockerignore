@@ -1,0 +1,13 @@
+# Exclude Python virtual environments
+venv/
+.venv/
+env/
+*/venv/
+*/.venv/
+
+# Exclude Python cache and build artifacts
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
